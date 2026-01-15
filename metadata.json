@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Mea Bibliotheca",
+  "description": "A sophisticated, user-friendly library management system for home collections. Features AI-powered book metadata fetching, reading stats, and a clean, modern private archive aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
